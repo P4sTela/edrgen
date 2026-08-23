@@ -120,4 +120,4 @@ swift run edrgen
 
 ## ライセンス
 
-未定（追加予定）
+MIT License。詳細は [LICENSE](LICENSE) を参照。
